@@ -1,0 +1,54 @@
+{
+  "min_length_cm": 30,
+  "catches": [
+    {
+      "species": "largemouth bass",
+      "weight_kg": 2.85,
+      "length_cm": 48,
+      "spot": "north reeds",
+      "bait": "jig"
+    },
+    {
+      "species": "largemouth bass",
+      "weight_kg": 1.6,
+      "length_cm": 41,
+      "spot": "dam wall",
+      "bait": "crankbait"
+    },
+    {
+      "species": "peacock bass",
+      "weight_kg": 3.4,
+      "length_cm": 55,
+      "spot": "north reeds",
+      "bait": "jig"
+    },
+    {
+      "species": "largemouth bass",
+      "weight_kg": 0.9,
+      "length_cm": 34,
+      "spot": "south bay",
+      "bait": "soft plastic"
+    },
+    {
+      "species": "peacock bass",
+      "weight_kg": 2.1,
+      "length_cm": 46,
+      "spot": "fallen timber",
+      "bait": "spinnerbait"
+    },
+    {
+      "species": "largemouth bass",
+      "weight_kg": 1.9,
+      "length_cm": 43,
+      "spot": "north reeds",
+      "bait": "soft plastic"
+    },
+    {
+      "species": "trahira",
+      "weight_kg": 0.7,
+      "length_cm": 28,
+      "spot": "south bay",
+      "bait": "jig"
+    }
+  ]
+}
